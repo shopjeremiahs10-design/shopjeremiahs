@@ -1,5 +1,5 @@
 /* ===== SHOP JEREMIAH'S — shared JS (linked to live Shopify catalog) ===== */
-const STORE = "https://dailybargains.org";
+const STORE = "https://shop.shopjeremiahs.com";
 const FALLBACK = "https://images.unsplash.com/photo-1607619056574-7b8d3ee536b2?w=600&q=70";
 
 /* Live catalog — synced from Shopify Admin (47 active products) */
